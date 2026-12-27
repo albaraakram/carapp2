@@ -1,0 +1,37 @@
+[
+  {
+    "id": "land", "ar": "لاند كروزر", "en": "Land Cruiser",
+    "year": 2022, "yearConfirmed": false, "trim": "GXR V6", "engine": "4.0 L V6", "fuel": "petrol",
+    "power": 271, "drive": "4×4", "seats": 7, "gears": 6, "automatic": true,
+    "source": "https://www.toyotayemen.com/en/vehicle-family/land-cruiser/",
+    "photo": "https://www.toyotayemen.com/wp-content/uploads/2022/12/1G3.png"
+  },
+  {
+    "id": "hilux", "ar": "هايلكس", "en": "Hilux",
+    "year": 2027, "yearConfirmed": true, "trim": "DC 4×2 MT", "engine": "2.4 L I4", "fuel": "diesel",
+    "power": 148, "drive": "4×2", "seats": 5, "gears": 5, "automatic": false,
+    "source": "https://www.toyotayemen.com/en/vehicle-family/hilux-2027/",
+    "photo": "https://www.toyotayemen.com/wp-content/uploads/2026/12/hilux-2027-home-slide.png"
+  },
+  {
+    "id": "prado", "ar": "برادو", "en": "Prado",
+    "year": 2024, "yearConfirmed": false, "trim": "TX", "engine": "2.8 L I4", "fuel": "diesel",
+    "power": 201, "drive": "4×4", "seats": 7, "gears": 8, "automatic": true,
+    "source": "https://www.toyotayemen.com/en/vehicle-family/prado/",
+    "photo": "https://www.toyotayemen.com/wp-content/uploads/2024/07/prado-hone03.png"
+  },
+  {
+    "id": "fortuner", "ar": "فورتشنر", "en": "Fortuner",
+    "year": 2023, "yearConfirmed": true, "trim": "A/T 4CYL", "engine": "2.7 L I4", "fuel": "petrol",
+    "power": 164, "drive": "4×4", "seats": 7, "gears": 5, "automatic": true,
+    "source": "https://www.toyotayemen.com/en/vehicle-family/fortuner/",
+    "photo": "https://www.toyotayemen.com/wp-content/uploads/2022/12/4-9.png"
+  },
+  {
+    "id": "camry", "ar": "كامري", "en": "Camry",
+    "year": 2025, "yearConfirmed": true, "trim": "GLE", "engine": "2.5 L I4", "fuel": "petrol",
+    "power": 201, "drive": "FWD", "seats": 5, "gears": 8, "automatic": true,
+    "source": "https://www.toyotayemen.com/en/vehicle-family/camry/",
+    "photo": "https://www.toyotayemen.com/wp-content/uploads/2024/09/bronze_0.png"
+  }
+]

@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.vite/
+# Private dealer photo sequences
+spins/

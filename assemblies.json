@@ -1,0 +1,11 @@
+{
+  "engine":       { "icon": "cog" },
+  "transmission": { "icon": "settings" },
+  "cooling":      { "icon": "fan" },
+  "brakes":       { "icon": "disc-3" },
+  "wheels":       { "icon": "circle-dot" },
+  "suspension":   { "icon": "move-vertical" },
+  "steering":     { "icon": "circle-gauge" },
+  "electrical":   { "icon": "battery-charging" },
+  "body":         { "icon": "car-front" }
+}

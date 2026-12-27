@@ -1,0 +1,47 @@
+{
+  "land": {
+    "path": "2026/10/lc300-360-darkgrey-v3-",
+    "format": "webp", "frames": 35, "angles": [1, 4, 13, 22],
+    "pins": {
+      "engine": [35, 36], "body": [69, 26], "brakes": [48, 66],
+      "wheels": [78, 61], "cooling": [23, 50], "electrical": [40, 43],
+      "suspension": [78, 48], "steering": [52, 30], "transmission": [57, 57]
+    }
+  },
+  "hilux": {
+    "path": "2026/10/hilux-2027-360-silver-v1-",
+    "format": "webp", "frames": 12, "angles": [12, 2, 5, 8],
+    "pins": {
+      "engine": [24, 44], "body": [59, 37], "brakes": [32, 72],
+      "wheels": [76, 67], "cooling": [14, 56], "electrical": [21, 51],
+      "suspension": [77, 56], "steering": [37, 40], "transmission": [44, 62]
+    }
+  },
+  "prado": {
+    "path": "2024/10/pgw", "reverse": true,
+    "format": "jpg", "frames": 24, "angles": [1, 22, 4, 10],
+    "pins": {
+      "engine": [28, 39], "body": [67, 31], "brakes": [41, 72],
+      "wheels": [75, 65], "cooling": [18, 51], "electrical": [26, 48],
+      "suspension": [75, 50], "steering": [44, 36], "transmission": [54, 60]
+    }
+  },
+  "fortuner": {
+    "path": "2026/10/fortuner-360-black-v6-",
+    "format": "webp", "frames": 48, "angles": [47, 7, 25, 34],
+    "pins": {
+      "engine": [27, 40], "body": [65, 31], "brakes": [44, 71],
+      "wheels": [78, 65], "cooling": [17, 52], "electrical": [23, 48],
+      "suspension": [78, 52], "steering": [45, 37], "transmission": [57, 61]
+    }
+  },
+  "camry": {
+    "path": "2026/10/camry-360-bronze-v5-",
+    "format": "webp", "frames": 60, "angles": [59, 9, 24, 39],
+    "pins": {
+      "engine": [32, 45], "body": [62, 40], "brakes": [45, 63],
+      "wheels": [73, 59], "cooling": [25, 57], "electrical": [33, 51],
+      "suspension": [73, 51], "steering": [45, 43], "transmission": [53, 59]
+    }
+  }
+}

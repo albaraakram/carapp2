@@ -1,0 +1,1161 @@
+[
+  {
+    "oem": "0415231090",
+    "ar": "فلتر زيت المحرك",
+    "en": "Oil filter element",
+    "assembly": "engine",
+    "price": 55.06,
+    "fitment": {
+      "camry": [
+        "/AURION/HV(ARL) 2006 - 2011",
+        "/AURION/HV(ARL) 2011 - 2017",
+        "/HYBRID  (ASIA) 2006 - 2012",
+        "/HYBRID  (ASIA) 2011 - 2020",
+        "/HYBRID  (ASIA) 2018",
+        "/HYBRID (CHINA) 2011 - 2017",
+        "/HYBRID (CHINA) 2017",
+        "/HYBRID 2017",
+        "2015 - 2017"
+      ],
+      "prado": [
+        "2010 - 2020"
+      ]
+    },
+    "image": "/parts/0415231090.webp",
+    "source": "https://parts.toyota.com.sa/en/product/0415231090",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "044650K090",
+    "ar": "طقم فحمات الفرامل",
+    "en": "Disc brake pad set",
+    "assembly": "brakes",
+    "price": 795.64,
+    "fitment": {
+      "fortuner": [
+        "2005 - 2012",
+        "2011 - 2021"
+      ],
+      "hilux": [
+        "2004 - 2012",
+        "2011 - 2021"
+      ]
+    },
+    "image": "/parts/044650K090.webp",
+    "source": "https://parts.toyota.com.sa/en/product/044650K090",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "0446506090",
+    "ar": "طقم فحمات الفرامل",
+    "en": "Disc brake pad set",
+    "assembly": "brakes",
+    "price": 378.23,
+    "fitment": {
+      "camry": [
+        "/AURION/HV(ARL) 2006 - 2011",
+        "/AURION/HV(ARL) 2011 - 2017"
+      ]
+    },
+    "image": "/parts/0446506090.webp",
+    "source": "https://parts.toyota.com.sa/en/product/0446506090",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "0446507010",
+    "ar": "طقم فحمات الفرامل",
+    "en": "Disc brake pad set",
+    "assembly": "brakes",
+    "price": 544.48,
+    "fitment": {
+      "camry": [
+        "2015 - 2017"
+      ]
+    },
+    "image": "/parts/0446507010.webp",
+    "source": "https://parts.toyota.com.sa/en/product/0446507010",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "0446560230",
+    "ar": "طقم فحمات الفرامل",
+    "en": "Disc brake pad set",
+    "assembly": "brakes",
+    "price": 713.12,
+    "fitment": {
+      "land": [
+        "100 1998 - 2007"
+      ]
+    },
+    "image": "/parts/0446560230.webp",
+    "source": "https://parts.toyota.com.sa/en/product/0446560230",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "0446535320",
+    "ar": "طقم فحمات الفرامل",
+    "en": "Disc brake pad set",
+    "assembly": "brakes",
+    "price": 448.5,
+    "fitment": {
+      "hilux": [
+        "1997 - 2006"
+      ]
+    },
+    "image": "/parts/0446535320.webp",
+    "source": "https://parts.toyota.com.sa/en/product/0446535320",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "0446560340",
+    "ar": "طقم فحمات الفرامل",
+    "en": "Disc brake pad set",
+    "assembly": "brakes",
+    "price": 713.12,
+    "fitment": {
+      "land": [
+        "2007"
+      ]
+    },
+    "image": "/parts/0446560340.webp",
+    "source": "https://parts.toyota.com.sa/en/product/0446560340",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "044650K160",
+    "ar": "طقم فحمات الفرامل",
+    "en": "Disc brake pad set",
+    "assembly": "brakes",
+    "price": 442.56,
+    "fitment": {
+      "hilux": [
+        "2004 - 2012",
+        "2011 - 2021"
+      ]
+    },
+    "image": "/parts/044650K160.webp",
+    "source": "https://parts.toyota.com.sa/en/product/044650K160",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "4351260220",
+    "ar": "قرص الفرامل الأمامي",
+    "en": "Front brake disc",
+    "assembly": "brakes",
+    "price": 1327.1,
+    "fitment": {
+      "land": [
+        "2007"
+      ]
+    },
+    "image": "/parts/4351260220.webp",
+    "source": "https://parts.toyota.com.sa/en/product/4351260220",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "4243106120",
+    "ar": "قرص الفرامل الخلفي",
+    "en": "Rear brake disc",
+    "assembly": "brakes",
+    "price": 859.33,
+    "fitment": {
+      "camry": [
+        "2015 - 2017"
+      ]
+    },
+    "image": "/parts/4243106120.webp",
+    "source": "https://parts.toyota.com.sa/en/product/4243106120",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "1780128030",
+    "ar": "فلتر هواء المحرك",
+    "en": "Engine air filter",
+    "assembly": "engine",
+    "price": 231.43,
+    "fitment": {
+      "camry": [
+        "(CHINA) 2006 - 2015",
+        "/AURION/HV(ARL) 2006 - 2011",
+        "/AURION/HV(ARL) 2011 - 2017",
+        "/HYBRID  (ASIA) 2006 - 2012",
+        "/HYBRID (CHINA) 2011 - 2017",
+        "2015 - 2017"
+      ]
+    },
+    "image": "/parts/1780128030.webp",
+    "source": "https://parts.toyota.com.sa/en/product/1780128030",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "9091901247",
+    "ar": "شمعة إشعال",
+    "en": "Spark plug",
+    "assembly": "engine",
+    "price": 93.52,
+    "fitment": {
+      "camry": [
+        "/AURION/HV(ARL) 2006 - 2011",
+        "/AURION/HV(ARL) 2011 - 2017",
+        "/HYBRID  (ASIA) 2006 - 2012"
+      ]
+    },
+    "image": "/parts/9091901247.webp",
+    "source": "https://parts.toyota.com.sa/en/product/9091901247",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "9091901233",
+    "ar": "شمعة إشعال",
+    "en": "Spark plug",
+    "assembly": "engine",
+    "price": 78.66,
+    "fitment": {
+      "camry": [
+        "/AURION/HV(ARL) 2011 - 2017",
+        "/HYBRID  (ASIA) 2011 - 2020",
+        "/HYBRID  (ASIA) 2018",
+        "/HYBRID (CHINA) 2011 - 2017",
+        "/HYBRID 2017"
+      ],
+      "land": [
+        "(CHINA) 2007 - 2016",
+        "2007",
+        "2021"
+      ],
+      "prado": [
+        "2009 - 2017",
+        "2010 - 2020",
+        "2017"
+      ]
+    },
+    "image": "/parts/9091901233.webp",
+    "source": "https://parts.toyota.com.sa/en/product/9091901233",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "8713958010",
+    "ar": "فلتر هواء المكيّف",
+    "en": "Cabin air filter",
+    "assembly": "cooling",
+    "price": 458.85,
+    "fitment": {
+      "camry": [
+        "/HYBRID (CHINA) 2017",
+        "/HYBRID (CHINA) 2024",
+        "/HYBRID 2017"
+      ],
+      "fortuner": [
+        "(SUV) 2021",
+        "(SUV) 2022",
+        "(SUV) 2023",
+        "(SUV) 2024",
+        "2015 - 2021",
+        "2020 - 2022"
+      ],
+      "hilux": [
+        "(DOUBLE CAB) 2021",
+        "(DOUBLE CAB) 2022",
+        "(DOUBLE CAB) 2023",
+        "(DOUBLE CAB) 2024",
+        "(DOUBLE CAB) 2025",
+        "(SCB/XTR) 2021",
+        "(SCB/XTR) 2022",
+        "(SCB/XTR) 2023",
+        "(SCB/XTR) 2024",
+        "(SCB/XTR) 2025",
+        "2015 - 2021",
+        "2020 - 2022",
+        "CHAMP 2023"
+      ],
+      "land": [
+        "2026"
+      ]
+    },
+    "image": "/parts/8713958010.webp",
+    "source": "https://parts.toyota.com.sa/en/product/8713958010",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "9098702025",
+    "ar": "مرحّل كهربائي",
+    "en": "Relay",
+    "assembly": "electrical",
+    "price": 299.6,
+    "fitment": {
+      "camry": [
+        "(ASIA) 2024",
+        "(AUSTRALIA) 2002 - 2006",
+        "/AURION/HV(ARL) 2006 - 2011",
+        "/AURION/HV(ARL) 2011 - 2017",
+        "/HYBRID  (ASIA) 2006 - 2012",
+        "/HYBRID (CHINA) 2011 - 2017",
+        "/HYBRID (CHINA) 2017",
+        "/HYBRID (CHINA) 2024",
+        "/HYBRID 2017",
+        "2002 - 2006",
+        "2024"
+      ],
+      "fortuner": [
+        "(SUV) 2021",
+        "(SUV) 2022",
+        "(SUV) 2023",
+        "(SUV) 2024",
+        "2005 - 2012",
+        "2011 - 2021",
+        "2015 - 2021",
+        "2020 - 2022"
+      ],
+      "hilux": [
+        "(DOUBLE CAB) 2021",
+        "(DOUBLE CAB) 2022",
+        "(DOUBLE CAB) 2023",
+        "(DOUBLE CAB) 2024",
+        "(DOUBLE CAB) 2025",
+        "(SCB/XTR) 2021",
+        "(SCB/XTR) 2022",
+        "(SCB/XTR) 2023",
+        "(SCB/XTR) 2024",
+        "(SCB/XTR) 2025",
+        "2004 - 2012",
+        "2011 - 2021",
+        "2015 - 2021",
+        "2020 - 2022",
+        "CHAMP 2023"
+      ],
+      "land": [
+        "100 1998 - 2007",
+        "2007",
+        "2021"
+      ],
+      "prado": [
+        "2002 - 2010",
+        "2009 - 2017",
+        "2017",
+        "2024"
+      ]
+    },
+    "image": "/parts/9098702025.webp",
+    "source": "https://parts.toyota.com.sa/en/product/9098702025",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "9098702012",
+    "ar": "مرحّل كهربائي",
+    "en": "Relay",
+    "assembly": "electrical",
+    "price": 156.98,
+    "fitment": {
+      "camry": [
+        "(JPP/SED) 1992 - 2001",
+        "2002 - 2006"
+      ],
+      "hilux": [
+        "1997 - 2006"
+      ],
+      "land": [
+        "100 1998 - 2007"
+      ]
+    },
+    "image": "/parts/9098702012.webp",
+    "source": "https://parts.toyota.com.sa/en/product/9098702012",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "163610E010",
+    "ar": "مروحة التبريد",
+    "en": "Cooling fan",
+    "assembly": "cooling",
+    "price": 644.05,
+    "fitment": {
+      "fortuner": [
+        "(SUV) 2021",
+        "(SUV) 2022",
+        "(SUV) 2023",
+        "(SUV) 2024",
+        "2020 - 2022"
+      ],
+      "hilux": [
+        "(DOUBLE CAB) 2021",
+        "(DOUBLE CAB) 2022",
+        "(DOUBLE CAB) 2023",
+        "(DOUBLE CAB) 2024",
+        "(DOUBLE CAB) 2025",
+        "(SCB/XTR) 2021",
+        "(SCB/XTR) 2022",
+        "(SCB/XTR) 2023",
+        "(SCB/XTR) 2024",
+        "(SCB/XTR) 2025",
+        "2020 - 2022"
+      ]
+    },
+    "image": "/parts/163610E010.webp",
+    "source": "https://parts.toyota.com.sa/en/product/163610E010",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "1637175030",
+    "ar": "بكرة المروحة",
+    "en": "Fan pulley",
+    "assembly": "cooling",
+    "price": 466.9,
+    "fitment": {
+      "hilux": [
+        "1997 - 2006"
+      ],
+      "prado": [
+        "2002 - 2010"
+      ]
+    },
+    "image": "/parts/1637175030.webp",
+    "source": "https://parts.toyota.com.sa/en/product/1637175030",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "1637175020",
+    "ar": "بكرة المروحة",
+    "en": "Fan pulley",
+    "assembly": "cooling",
+    "price": 296.7,
+    "fitment": {
+      "hilux": [
+        "1997 - 2006"
+      ]
+    },
+    "image": "/parts/1637175020.webp",
+    "source": "https://parts.toyota.com.sa/en/product/1637175020",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "164000P380",
+    "ar": "مبرد المحرك",
+    "en": "Radiator",
+    "assembly": "cooling",
+    "price": 3992.55,
+    "fitment": {
+      "camry": [
+        "2015 - 2017"
+      ]
+    },
+    "image": "/parts/164000P380.webp",
+    "source": "https://parts.toyota.com.sa/en/product/164000P380",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "1226275130",
+    "ar": "خرطوم التهوية",
+    "en": "Ventilation hose",
+    "assembly": "cooling",
+    "price": 123.05,
+    "fitment": {
+      "hilux": [
+        "1997 - 2006"
+      ],
+      "prado": [
+        "2002 - 2010"
+      ]
+    },
+    "image": "/parts/1226275130.webp",
+    "source": "https://parts.toyota.com.sa/en/product/1226275130",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "177000L082",
+    "ar": "مجموعة تنقية الهواء",
+    "en": "Air cleaner assembly",
+    "assembly": "engine",
+    "price": 3176.3,
+    "fitment": {
+      "fortuner": [
+        "2005 - 2012"
+      ],
+      "hilux": [
+        "2004 - 2012",
+        "2011 - 2021"
+      ]
+    },
+    "image": "/parts/177000L082.webp",
+    "source": "https://parts.toyota.com.sa/en/product/177000L082",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "1770038170",
+    "ar": "مجموعة تنقية الهواء",
+    "en": "Air cleaner assembly",
+    "assembly": "engine",
+    "price": 1353.39,
+    "fitment": {
+      "land": [
+        "(CHINA) 2007 - 2016",
+        "2007"
+      ]
+    },
+    "image": "/parts/1770038170.webp",
+    "source": "https://parts.toyota.com.sa/en/product/1770038170",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "220300C020",
+    "ar": "بوابة الهواء",
+    "en": "Throttle body",
+    "assembly": "engine",
+    "price": 3998.83,
+    "fitment": {
+      "fortuner": [
+        "2005 - 2012",
+        "2011 - 2021"
+      ],
+      "hilux": [
+        "2004 - 2012",
+        "2011 - 2021"
+      ]
+    },
+    "image": "/parts/220300C020.webp",
+    "source": "https://parts.toyota.com.sa/en/product/220300C020",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "232092401008",
+    "ar": "طقم بخاخات الوقود",
+    "en": "Fuel injector set",
+    "assembly": "engine",
+    "price": 2250.55,
+    "fitment": {
+      "camry": [
+        "(ASIA) 2024",
+        "/HYBRID  (ASIA) 2018",
+        "/HYBRID (CHINA) 2017",
+        "/HYBRID (CHINA) 2024",
+        "/HYBRID 2017",
+        "2024"
+      ]
+    },
+    "image": "/parts/232092401008.webp",
+    "source": "https://parts.toyota.com.sa/en/product/232092401008",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "1354075020",
+    "ar": "شدّاد سلسلة التوقيت",
+    "en": "Timing chain tensioner",
+    "assembly": "engine",
+    "price": 132.76,
+    "fitment": {
+      "hilux": [
+        "1997 - 2006"
+      ],
+      "prado": [
+        "2002 - 2010"
+      ]
+    },
+    "image": "/parts/1354075020.webp",
+    "source": "https://parts.toyota.com.sa/en/product/1354075020",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "9043012031",
+    "ar": "حشية مانعة للتسرب",
+    "en": "Gasket",
+    "assembly": "engine",
+    "price": 4.71,
+    "fitment": {
+      "camry": [
+        "(ASIA) 2024",
+        "(AUSTRALIA) 2002 - 2006",
+        "(CHINA) 2006 - 2015",
+        "(JPP/SED) 1992 - 2001",
+        "(NAP/SED/WG) 1992 - 1996",
+        "/AURION/HV(ARL) 2006 - 2011",
+        "/AURION/HV(ARL) 2011 - 2017",
+        "/HYBRID  (ASIA) 2006 - 2012",
+        "/HYBRID  (ASIA) 2011 - 2020",
+        "/HYBRID  (ASIA) 2018",
+        "/HYBRID (CHINA) 2011 - 2017",
+        "/HYBRID (CHINA) 2017",
+        "/HYBRID 2017",
+        "2002 - 2006",
+        "2015 - 2017",
+        "2024"
+      ],
+      "fortuner": [
+        "(SUV) 2021",
+        "(SUV) 2022",
+        "(SUV) 2023",
+        "(SUV) 2024",
+        "2005 - 2012",
+        "2011 - 2021",
+        "2015 - 2021",
+        "2020 - 2022"
+      ],
+      "hilux": [
+        "(DOUBLE CAB) 2021",
+        "(DOUBLE CAB) 2022",
+        "(DOUBLE CAB) 2023",
+        "(DOUBLE CAB) 2024",
+        "(DOUBLE CAB) 2025",
+        "(SCB/XTR) 2021",
+        "(SCB/XTR) 2022",
+        "(SCB/XTR) 2023",
+        "(SCB/XTR) 2024",
+        "(SCB/XTR) 2025",
+        "1983 - 1998",
+        "1997 - 2006",
+        "2004 - 2012",
+        "2011 - 2021",
+        "2015 - 2021",
+        "2020 - 2022",
+        "CHAMP 2023"
+      ],
+      "land": [
+        "(CHINA) 2007 - 2016",
+        "100 1998 - 2007",
+        "1990 - 2006",
+        "1990 - 2007",
+        "1990 - 2008",
+        "2007",
+        "2021",
+        "2026"
+      ],
+      "prado": [
+        "2002 - 2010",
+        "2009 - 2017",
+        "2010 - 2020",
+        "2017",
+        "2024"
+      ]
+    },
+    "image": "/parts/9043012031.webp",
+    "source": "https://parts.toyota.com.sa/en/product/9043012031",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "0444635080",
+    "ar": "طقم حشيات التوجيه المعزز",
+    "en": "Power steering seal kit",
+    "assembly": "steering",
+    "price": 131.86,
+    "fitment": {
+      "land": [
+        "2021"
+      ]
+    },
+    "image": "/parts/0444635080.webp",
+    "source": "https://parts.toyota.com.sa/en/product/0444635080",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "044460B030",
+    "ar": "طقم حشيات التوجيه المعزز",
+    "en": "Power steering seal kit",
+    "assembly": "steering",
+    "price": 110.33,
+    "fitment": {
+      "camry": [
+        "(AUSTRALIA) 2002 - 2006",
+        "2002 - 2006"
+      ],
+      "fortuner": [
+        "(SUV) 2021",
+        "(SUV) 2022",
+        "2005 - 2012",
+        "2011 - 2021",
+        "2015 - 2021",
+        "2020 - 2022"
+      ],
+      "hilux": [
+        "(DOUBLE CAB) 2021",
+        "(DOUBLE CAB) 2022",
+        "(DOUBLE CAB) 2023",
+        "(DOUBLE CAB) 2024",
+        "(SCB/XTR) 2021",
+        "(SCB/XTR) 2022",
+        "(SCB/XTR) 2023",
+        "(SCB/XTR) 2024",
+        "2004 - 2012",
+        "2011 - 2021",
+        "2015 - 2021",
+        "2020 - 2022"
+      ]
+    },
+    "image": "/parts/044460B030.webp",
+    "source": "https://parts.toyota.com.sa/en/product/044460B030",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "044450K071",
+    "ar": "طقم حشيات التوجيه المعزز",
+    "en": "Power steering seal kit",
+    "assembly": "steering",
+    "price": 538.2,
+    "fitment": {
+      "hilux": [
+        "2004 - 2012",
+        "2011 - 2021"
+      ]
+    },
+    "image": "/parts/044450K071.webp",
+    "source": "https://parts.toyota.com.sa/en/product/044450K071",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "8463348020",
+    "ar": "سلك مفتاح مثبت السرعة",
+    "en": "Cruise control switch wire",
+    "assembly": "steering",
+    "price": 36.24,
+    "fitment": {
+      "camry": [
+        "(CHINA) 2006 - 2015",
+        "/AURION/HV(ARL) 2006 - 2011",
+        "/AURION/HV(ARL) 2011 - 2017",
+        "/HYBRID  (ASIA) 2006 - 2012",
+        "/HYBRID  (ASIA) 2011 - 2020",
+        "/HYBRID (CHINA) 2011 - 2017"
+      ],
+      "fortuner": [
+        "(SUV) 2021",
+        "(SUV) 2022",
+        "(SUV) 2023",
+        "(SUV) 2024",
+        "2005 - 2012",
+        "2011 - 2021",
+        "2015 - 2021",
+        "2020 - 2022"
+      ],
+      "hilux": [
+        "(DOUBLE CAB) 2021",
+        "(DOUBLE CAB) 2022",
+        "(DOUBLE CAB) 2023",
+        "(DOUBLE CAB) 2024",
+        "(SCB/XTR) 2021",
+        "(SCB/XTR) 2022",
+        "(SCB/XTR) 2023",
+        "(SCB/XTR) 2024",
+        "2004 - 2012",
+        "2011 - 2021",
+        "2015 - 2021",
+        "2020 - 2022"
+      ],
+      "land": [
+        "(CHINA) 2007 - 2016",
+        "2007"
+      ],
+      "prado": [
+        "2009 - 2017",
+        "2010 - 2020"
+      ]
+    },
+    "image": "/parts/8463348020.webp",
+    "source": "https://parts.toyota.com.sa/en/product/8463348020",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "04483KK010",
+    "ar": "طقم وصلات النابض الخلفي",
+    "en": "Rear spring shackle kit",
+    "assembly": "suspension",
+    "price": 965.17,
+    "fitment": {
+      "hilux": [
+        "2015 - 2021"
+      ]
+    },
+    "image": "/parts/04483KK010.webp",
+    "source": "https://parts.toyota.com.sa/en/product/04483KK010",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "044830K050",
+    "ar": "طقم وصلات النابض الخلفي",
+    "en": "Rear spring shackle kit",
+    "assembly": "suspension",
+    "price": 530.13,
+    "fitment": {
+      "hilux": [
+        "2004 - 2012",
+        "2011 - 2021"
+      ]
+    },
+    "image": "/parts/044830K050.webp",
+    "source": "https://parts.toyota.com.sa/en/product/044830K050",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "0448160020",
+    "ar": "طقم وصلات النابض الخلفي",
+    "en": "Rear spring shackle kit",
+    "assembly": "suspension",
+    "price": 364.18,
+    "fitment": {
+      "land": [
+        "1980 - 1986",
+        "1980 - 1987",
+        "1984 - 1990"
+      ]
+    },
+    "image": "/parts/0448160020.webp",
+    "source": "https://parts.toyota.com.sa/en/product/0448160020",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "0448435070",
+    "ar": "طقم مسامير النابض",
+    "en": "Spring pin kit",
+    "assembly": "suspension",
+    "price": 236.9,
+    "fitment": {
+      "hilux": [
+        "1997 - 2006"
+      ]
+    },
+    "image": "/parts/0448435070.webp",
+    "source": "https://parts.toyota.com.sa/en/product/0448435070",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "4855933020",
+    "ar": "غطاء ممتص الصدمات",
+    "en": "Shock absorber cover",
+    "assembly": "suspension",
+    "price": 63.75,
+    "fitment": {
+      "camry": [
+        "(ASIA) 2024",
+        "/HYBRID  (ASIA) 2018",
+        "/HYBRID 2017",
+        "2024"
+      ]
+    },
+    "image": "/parts/4855933020.webp",
+    "source": "https://parts.toyota.com.sa/en/product/4855933020",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "4855347010",
+    "ar": "غطاء علوي لممتص الصدمات",
+    "en": "Shock absorber cap",
+    "assembly": "suspension",
+    "price": 27.81,
+    "fitment": {
+      "camry": [
+        "/HYBRID 2017",
+        "2024"
+      ]
+    },
+    "image": "/parts/4855347010.webp",
+    "source": "https://parts.toyota.com.sa/en/product/4855347010",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "90948T3001",
+    "ar": "حلقة تثبيت ممتص الصدمات",
+    "en": "Shock absorber washer",
+    "assembly": "suspension",
+    "price": 25.12,
+    "fitment": {
+      "fortuner": [
+        "2005 - 2012",
+        "2011 - 2021"
+      ],
+      "hilux": [
+        "(DOUBLE CAB) 2021",
+        "(DOUBLE CAB) 2022",
+        "(DOUBLE CAB) 2023",
+        "(DOUBLE CAB) 2024",
+        "(DOUBLE CAB) 2025",
+        "(SCB/XTR) 2021",
+        "(SCB/XTR) 2022",
+        "(SCB/XTR) 2023",
+        "(SCB/XTR) 2024",
+        "(SCB/XTR) 2025",
+        "2004 - 2012",
+        "2011 - 2021",
+        "2015 - 2021",
+        "2020 - 2022",
+        "CHAMP 2023"
+      ]
+    },
+    "image": "/parts/90948T3001.webp",
+    "source": "https://parts.toyota.com.sa/en/product/90948T3001",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "90948T3002",
+    "ar": "حلقة تثبيت ممتص الصدمات",
+    "en": "Shock absorber washer",
+    "assembly": "suspension",
+    "price": 36.8,
+    "fitment": {
+      "fortuner": [
+        "2005 - 2012",
+        "2011 - 2021"
+      ],
+      "hilux": [
+        "(DOUBLE CAB) 2021",
+        "(DOUBLE CAB) 2022",
+        "(DOUBLE CAB) 2023",
+        "(DOUBLE CAB) 2024",
+        "(DOUBLE CAB) 2025",
+        "(SCB/XTR) 2021",
+        "(SCB/XTR) 2022",
+        "(SCB/XTR) 2023",
+        "(SCB/XTR) 2024",
+        "(SCB/XTR) 2025",
+        "2004 - 2012",
+        "2011 - 2021",
+        "2015 - 2021",
+        "2020 - 2022",
+        "CHAMP 2023"
+      ]
+    },
+    "image": "/parts/90948T3002.webp",
+    "source": "https://parts.toyota.com.sa/en/product/90948T3002",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "0442806411",
+    "ar": "طقم أغطية عمود الدفع الأمامي",
+    "en": "Front drive shaft boot kit",
+    "assembly": "transmission",
+    "price": 746.3,
+    "fitment": {
+      "camry": [
+        "/AURION/HV(ARL) 2011 - 2017"
+      ]
+    },
+    "image": "/parts/0442806411.webp",
+    "source": "https://parts.toyota.com.sa/en/product/0442806411",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "0442733110",
+    "ar": "طقم أغطية عمود الدفع الأمامي",
+    "en": "Front drive shaft boot kit",
+    "assembly": "transmission",
+    "price": 766.04,
+    "fitment": {
+      "camry": [
+        "/HYBRID 2017"
+      ]
+    },
+    "image": "/parts/0442733110.webp",
+    "source": "https://parts.toyota.com.sa/en/product/0442733110",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "4260712020",
+    "ar": "حساس ضغط الإطارات",
+    "en": "Tire pressure sensor",
+    "assembly": "wheels",
+    "price": 477.2,
+    "fitment": {
+      "camry": [
+        "/HYBRID  (ASIA) 2018",
+        "/HYBRID 2017"
+      ],
+      "land": [
+        "2007",
+        "2021"
+      ]
+    },
+    "image": "/parts/4260712020.webp",
+    "source": "https://parts.toyota.com.sa/en/product/4260712020",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "4260752040",
+    "ar": "حساس ضغط الإطارات",
+    "en": "Tire pressure sensor",
+    "assembly": "wheels",
+    "price": 611.8,
+    "fitment": {
+      "fortuner": [
+        "(SUV) 2021",
+        "(SUV) 2022",
+        "(SUV) 2023",
+        "(SUV) 2024"
+      ],
+      "hilux": [
+        "(DOUBLE CAB) 2021",
+        "(DOUBLE CAB) 2022",
+        "(DOUBLE CAB) 2023",
+        "(DOUBLE CAB) 2024",
+        "(SCB/XTR) 2021",
+        "(SCB/XTR) 2022",
+        "(SCB/XTR) 2023",
+        "(SCB/XTR) 2024"
+      ]
+    },
+    "image": "/parts/4260752040.webp",
+    "source": "https://parts.toyota.com.sa/en/product/4260752040",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "4260742021",
+    "ar": "حساس ضغط الإطارات",
+    "en": "Tire pressure sensor",
+    "assembly": "wheels",
+    "price": 476.31,
+    "fitment": {
+      "camry": [
+        "/AURION/HV(ARL) 2011 - 2017"
+      ],
+      "fortuner": [
+        "(SUV) 2021",
+        "2015 - 2021",
+        "2020 - 2022"
+      ],
+      "hilux": [
+        "(DOUBLE CAB) 2021",
+        "(SCB/XTR) 2021",
+        "2015 - 2021",
+        "2020 - 2022"
+      ],
+      "prado": [
+        "2009 - 2017"
+      ]
+    },
+    "image": "/parts/4260742021.webp",
+    "source": "https://parts.toyota.com.sa/en/product/4260742021",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "4260760010",
+    "ar": "حساس ضغط الإطارات",
+    "en": "Tire pressure sensor",
+    "assembly": "wheels",
+    "price": 332.51,
+    "fitment": {
+      "camry": [
+        "/HYBRID  (ASIA) 2011 - 2020",
+        "/HYBRID  (ASIA) 2018",
+        "/HYBRID 2017"
+      ],
+      "land": [
+        "2007"
+      ]
+    },
+    "image": "/parts/4260760010.webp",
+    "source": "https://parts.toyota.com.sa/en/product/4260760010",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "4260726010",
+    "ar": "حساس ضغط الإطارات",
+    "en": "Tire pressure sensor",
+    "assembly": "wheels",
+    "price": 477.2,
+    "fitment": {
+      "land": [
+        "2007"
+      ]
+    },
+    "image": "/parts/4260726010.webp",
+    "source": "https://parts.toyota.com.sa/en/product/4260726010",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "4260726040",
+    "ar": "حساس ضغط الإطارات",
+    "en": "Tire pressure sensor",
+    "assembly": "wheels",
+    "price": 477.2,
+    "fitment": {
+      "land": [
+        "2007"
+      ]
+    },
+    "image": "/parts/4260726040.webp",
+    "source": "https://parts.toyota.com.sa/en/product/4260726040",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "853300K052",
+    "ar": "مضخة سائل المسّاحات",
+    "en": "Windshield washer pump",
+    "assembly": "body",
+    "price": 293.32,
+    "fitment": {
+      "fortuner": [
+        "(SUV) 2021",
+        "(SUV) 2022",
+        "(SUV) 2023",
+        "(SUV) 2024",
+        "2015 - 2021",
+        "2020 - 2022"
+      ],
+      "land": [
+        "2026"
+      ]
+    },
+    "image": "/parts/853300K052.webp",
+    "source": "https://parts.toyota.com.sa/en/product/853300K052",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "8521233260",
+    "ar": "شفرة مسّاحة الزجاج",
+    "en": "Wiper blade",
+    "assembly": "body",
+    "price": 120.31,
+    "fitment": {
+      "camry": [
+        "/HYBRID  (ASIA) 2011 - 2020"
+      ]
+    },
+    "image": "/parts/8521233260.webp",
+    "source": "https://parts.toyota.com.sa/en/product/8521233260",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "8499970010",
+    "ar": "مصباح كهربائي",
+    "en": "Light bulb",
+    "assembly": "electrical",
+    "price": 42.16,
+    "fitment": {
+      "land": [
+        "1990 - 2007",
+        "1990 - 2008",
+        "2007"
+      ]
+    },
+    "image": "/parts/8499970010.webp",
+    "source": "https://parts.toyota.com.sa/en/product/8499970010",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "9007202005",
+    "ar": "مصباح كهربائي",
+    "en": "Light bulb",
+    "assembly": "electrical",
+    "price": 10.11,
+    "fitment": {
+      "camry": [
+        "(JPP/SED) 1992 - 2001",
+        "(NAP/SED/WG) 1992 - 1996"
+      ],
+      "land": [
+        "1990 - 2006"
+      ]
+    },
+    "image": "/parts/9007202005.webp",
+    "source": "https://parts.toyota.com.sa/en/product/9007202005",
+    "accessed": "2026-12-25"
+  },
+  {
+    "oem": "4260360570",
+    "ar": "غطاء مركز الجنط",
+    "en": "Wheel center cap",
+    "assembly": "wheels",
+    "price": 348.45,
+    "fitment": {
+      "land": [
+        "100 1998 - 2007"
+      ]
+    },
+    "image": "/parts/4260360570.webp",
+    "source": "https://parts.toyota.com.sa/en/product/4260360570",
+    "accessed": "2026-12-25"
+  }
+]
